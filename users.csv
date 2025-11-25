@@ -1,0 +1,9 @@
+username,first,last,email,password,group
+jsmith,John,Smith,jsmith@example.com,StudentPass123!,students
+adoe,Alice,Doe,adoe@example.com,StudentPass456!,students
+bwilson,Bob,Wilson,bwilson@example.com,PostgradPass123!,postgrads
+cjones,Carol,Jones,cjones@example.com,PostgradPass456!,postgrads
+dbrown,David,Brown,dbrown@example.com,LecturerPass123!,lecturers
+egarcia,Emma,Garcia,egarcia@example.com,LecturerPass456!,lecturers
+fmiller,Frank,Miller,fmiller@example.com,AccountOpsPass123!,account-ops
+gdavis,Grace,Davis,gdavis@example.com,AdminPass123!,admins
